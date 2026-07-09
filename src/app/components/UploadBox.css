@@ -1,0 +1,56 @@
+.uploadBox{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border-radius: 10px;
+    gap: 20px;
+    background-color: blanchedalmond;
+}
+.uploadBox input{
+    width: 35%;
+    min-height:40px;
+}
+.uploadBox textarea{
+    width: 100%;
+    min-height: 100px;
+    font-size: 30px;
+}
+.uploadBox button{
+    background-color: lightblue;
+    font-size: 30px;
+    width: 20%;
+    min-height: 50px;
+    align-self: flex-end;
+}
+.postImage{
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+}
+h2{
+    color: aliceblue;
+    font-size: 40px;
+    text-align: center;
+}
+#comment-section{
+    color: white;
+}
+.comment-button{
+  width: 20%;
+  min-height: 40px;
+  font-size: 30px;
+}
+.postcomment-button{
+  width: 10%;
+  min-height: 20px;
+  font-size: 30px;
+}
+.comment-area{
+    display: flex;
+    width: 30%;
+    min-height: 20px;
+    justify-content: center;
+    align-items: center;
+}
